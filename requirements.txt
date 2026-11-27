@@ -1,5 +1,6 @@
+# Web demo (Gradio) + local webcam app.
+# torch comes in as an ultralytics dependency (CPU wheel from PyPI).
 ultralytics>=8.2.0
-opencv-python>=4.9.0
+gradio>=4.44.0
+opencv-python-headless>=4.9.0
 numpy>=1.24.0
-torch>=2.1.0
-torchvision>=0.16.0

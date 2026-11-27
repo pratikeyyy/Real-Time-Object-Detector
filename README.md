@@ -9,6 +9,34 @@
 
 ---
 
+## 🌐 Live web demo
+
+`app.py` is a Gradio web demo: upload an image (or a short video) and it
+draws detection boxes on it. Run it locally with:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+then open http://localhost:7860
+
+> **Honest label:** this demo runs a **pretrained YOLOv8n model** (COCO 80
+> everyday classes: person, car, bus, dog, …). There is **no custom
+> helmet / PPE / safety-gear training** in this repo — no training code,
+> no dataset, no trained weights — so it cannot detect helmets or safety
+> jackets. It is a generic object detection demo, not a PPE checker.
+
+### Deploying it free
+
+- **Hugging Face Spaces (free CPU):** create a Space with SDK `Gradio`,
+  upload `app.py`, `requirements.txt` and the `examples/` folder.
+  Needs a Hugging Face account + token.
+- **Render (free tier):** `render.yaml` in this repo defines the service —
+  connect the repo in the Render dashboard. Needs a Render account.
+
+---
+
 ## 📌 Overview
 
 **Real-Time Object Detector** is a computer vision application capable of detecting and tracking multiple objects from a webcam or video stream in real time.

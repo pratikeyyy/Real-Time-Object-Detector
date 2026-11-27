@@ -1,0 +1,18 @@
+# Render free-tier deployment for the Gradio web demo (app.py).
+# Free plan: web service, spins down after inactivity, no card required.
+# NOTE: Render needs a Render account + the repo connected in the dashboard
+# (or a Render API key). This file alone does not deploy anything.
+services:
+  - type: web
+    name: realtime-object-detector
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"
+      - key: YOLO_WEIGHTS
+        value: yolov8n.pt
+    healthCheckPath: /
