@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-29",
+  "hardware": "CPU-only cloud VM (x86_64), torch 2.15.0+cu132, ultralytics 8.4.220, opencv 5.1.0, torch threads 3, device=cpu, half=False (predict path) / half=True (app track path, as shipped)",
+  "video": "/home/hatch/workspace/object-detector-live/repo/examples/test_video.mp4",
+  "video_info": {
+    "frames": 300,
+    "declared_frames": 300,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720
+  },
+  "settings": {
+    "conf": 0.3,
+    "iou": 0.5,
+    "imgsz": 640,
+    "warmup": 10
+  },
+  "results": [
+    {
+      "model": "yolov8n",
+      "path": "predict (detection only, no tracker)",
+      "frames": 300,
+      "mean_latency_ms": 80.01,
+      "p50_latency_ms": 85.32,
+      "p95_latency_ms": 115.56,
+      "min_latency_ms": 29.54,
+      "max_latency_ms": 223.46,
+      "inference_fps": 12.5,
+      "end_to_end_fps": 12.46,
+      "total_detections": 1209,
+      "mean_detections_per_frame": 4.03,
+      "top_classes": {
+        "person": 775,
+        "bus": 297,
+        "car": 108,
+        "chair": 20,
+        "airplane": 9
+      }
+    },
+    {
+      "model": "yolov8s",
+      "path": "predict (detection only, no tracker)",
+      "frames": 300,
+      "mean_latency_ms": 190.91,
+      "p50_latency_ms": 187.68,
+      "p95_latency_ms": 291.56,
+      "min_latency_ms": 125.65,
+      "max_latency_ms": 411.04,
+      "inference_fps": 5.24,
+      "end_to_end_fps": 5.23,
+      "total_detections": 1314,
+      "mean_detections_per_frame": 4.38,
+      "top_classes": {
+        "person": 898,
+        "bus": 253,
+        "car": 111,
+        "skateboard": 52
+      }
+    },
+    {
+      "model": "yolov8m",
+      "path": "predict (detection only, no tracker)",
+      "frames": 300,
+      "mean_latency_ms": 415.4,
+      "p50_latency_ms": 387.83,
+      "p95_latency_ms": 613.11,
+      "min_latency_ms": 320.83,
+      "max_latency_ms": 1279.58,
+      "inference_fps": 2.41,
+      "end_to_end_fps": 2.4,
+      "total_detections": 1307,
+      "mean_detections_per_frame": 4.36,
+      "top_classes": {
+        "person": 960,
+        "bus": 300,
+        "cup": 12,
+        "frisbee": 10,
+        "suitcase": 9
+      }
+    },
+    {
+      "model": "yolov8n",
+      "path": "track (YOLO + ByteTrack, as the app runs it)",
+      "frames": 300,
+      "mean_latency_ms": 84.57,
+      "p50_latency_ms": 87.25,
+      "p95_latency_ms": 157.66,
+      "min_latency_ms": 30.86,
+      "max_latency_ms": 292.46,
+      "inference_fps": 11.82,
+      "end_to_end_fps": 11.82,
+      "total_detections": 1086,
+      "mean_detections_per_frame": 3.62,
+      "unique_track_ids": 9,
+      "top_classes": {}
+    }
+  ]
+}
